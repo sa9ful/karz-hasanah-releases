@@ -1,3 +1,5 @@
-# করযে হাসানাহ — অ্যাপ ডাউনলোড
+# করযে হাসানাহ — ডাউনলোড
 
-সর্বশেষ অ্যাপ: [KarzHasanah-latest.apk](KarzHasanah-latest.apk) (v1.0.62)
+অ্যান্ড্রয়েড অ্যাপ: [KarzHasanah-latest.apk](KarzHasanah-latest.apk) (v1.0.63)
+
+উইন্ডোজ পিসি সফটওয়্যার: [Releases](https://github.com/sa9ful/karz-hasanah-releases/releases)
